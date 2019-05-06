@@ -2,7 +2,7 @@
 
 
 ## docker-compose.yml
-```
+```yml
 version: '2'
 
 services:
@@ -24,7 +24,7 @@ services:
 
 
 ## .env
-```
+```sh
 DRONE_SERVER_PROTO=https
 DRONE_SERVER_HOST=ci.signalwerk.ch
 DRONE_GITHUB_CLIENT_ID=🤓
