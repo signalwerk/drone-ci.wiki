@@ -1,2 +1,2 @@
-Drone CI
+## Drone CI
 * [Install](./Install)
