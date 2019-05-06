@@ -1,2 +1,6 @@
 ## Drone CI
-* [Install](./Install)
+* [Install DNS](./Install-DNS)
+* [Install Drone CI](./Install-Drone-CI)
+
+
+
